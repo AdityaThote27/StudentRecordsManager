@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="studentrecords.StudentDatabaseTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2025-08-05T20:07:36.203Z" hostname="ADITYA" time="0.096">
+  <properties/>
+  <testcase name="testUpdateStudent()" classname="studentrecords.StudentDatabaseTest" time="0.076"/>
+  <testcase name="testAddStudent()" classname="studentrecords.StudentDatabaseTest" time="0.003"/>
+  <testcase name="testDeleteInvalidStudent()" classname="studentrecords.StudentDatabaseTest" time="0.005"/>
+  <testcase name="testDeleteStudent()" classname="studentrecords.StudentDatabaseTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
